@@ -26,12 +26,12 @@ Generator helix: garis helix (line) dan coil kawat 3D, satuan milimeter.
 
 1. Tutup SketchUp.
 2. Extension Manager > Install Extension -> pilih `dist/chiisa_coil_v0.1.0.rbz`.
-3. Atau salin manual: `chiisa_coil.rbz` dan folder `chiisa_coil/` ke `%APPDATA%\SketchUp\SketchUp 20XX\SketchUp\Plugins\`.
+3. Atau salin manual: `chiisa_coil.rb` dan folder `chiisa_coil/` ke `%APPDATA%\SketchUp\SketchUp 20XX\SketchUp\Plugins\`.
 
 ## Struktur
 
 ```text
-chiisa_coil.rb        # loader extension
+chiisa_coil.rb           # loader extension
 chiisa_coil/          # modul plugin + ikon
 _test/                     # uji headless (tanpa SketchUp)
 dist/                      # riwayat rbz
